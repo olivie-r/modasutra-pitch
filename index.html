@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     MODA SUTRA x CyberForge Media - Growth Plan: US Phase 1, Japan Phase 2
+     Design language: CyberForge house template, Valencia reskin
+     (IBM Plex Sans labels, medallion numbering, no kanji, no em dashes).
+     Content truth: discovery call 2026-07-17, research dossier 2026-07-20.
+     Pricing: CFM Bronze/Silver/Gold client line items (internal margin
+     data intentionally excluded from this client-facing deck).
+     Confidential. Prepared for Namit Luther, Moda Sutra.
+============================================================ -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B1B1B" />
+  <title>Moda Sutra | Growth Plan: US + Japan | CyberForge Media</title>
+  <meta name="description" content="A two-phase growth plan for Moda Sutra: the US engine built and fed first, then Japan market entry on proof. Prepared by CyberForge Media." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preload" as="font" type="font/woff2" href="brown-bold.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="brown-regular.woff2" crossorigin />
+
+  <meta property="og:title" content="Moda Sutra | Growth Plan: US + Japan | CyberForge Media" />
+  <meta property="og:description" content="Two-phase growth plan. Confidential. Prepared for Moda Sutra." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
+  <style>
+    /* ===== FONTS (Brown = CFM brand face, self-hosted) ===== */
+    @font-face{font-family:'Brown';src:url('brown-bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+    @font-face{font-family:'Brown';src:url('brown-regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+
+    /* ===== RESET + TOKENS ===== */
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    :root{
+      --bg:#1B1B1B;
+      --surface:#212121;
+      --surface-2:#282828;
+      --surface-3:#2e2e2e;
+      --border:rgba(255,255,255,.07);
+      --border-hi:rgba(255,255,255,.13);
+      --magenta-rgb:255,0,255;
+      --magenta:rgb(var(--magenta-rgb));
+      --magenta-soft:rgba(var(--magenta-rgb),.46);
+      --magenta-glow:rgba(var(--magenta-rgb),.2);
+      --magenta-dim:rgba(var(--magenta-rgb),.08);
+      --hanko:#E5322E;
+      --amber:#ffcc44;
+      --blue:#5b7bff;
+      --green:#5ec87a;
+      --white:#fff;
+      --ink-2:rgba(255,255,255,.74);
+      --gray:#8b8b99;
+      --gray-2:#56565f;
+      --display:'Brown',sans-serif;
+      --body:'Brown',sans-serif;
+      --mono:'IBM Plex Sans',sans-serif;
+      --jp:'Zen Kaku Gothic New',sans-serif;
+      --jp-serif:'Zen Kaku Gothic New',sans-serif;
+      --radius:4px;
+      --radius-card:8px;
+      --nav-h:60px;
+      --maxw:1180px;
+    }
+    html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 16px);overflow-x:hidden;-webkit-text-size-adjust:100%}
+    html{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.22) transparent}
+    ::-webkit-scrollbar{width:11px;height:11px}
+    ::-webkit-scrollbar-track{background:transparent}
+    ::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:999px;border:3px solid transparent;background-clip:content-box}
+    ::-webkit-scrollbar-thumb:hover{background:rgba(255,255,255,.30);background-clip:content-box;border:3px solid transparent}
+
+    body{background:var(--bg);color:var(--white);font-family:var(--body);font-weight:400;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+    body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.03;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size:200px 200px}
+
+    img,svg{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
+    button{font-family:inherit;cursor:pointer}
+    .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+
+    /* ===== SHARED TYPE ===== */
+    .h-xl{font-family:var(--display);font-weight:700;line-height:1.05;letter-spacing:-.025em;font-size:clamp(32px,7.4vw,60px)}
+    .h-lg{font-family:var(--display);font-weight:700;line-height:1.07;letter-spacing:-.02em;font-size:clamp(27px,6vw,44px)}
+    .h-md{font-family:var(--display);font-weight:700;line-height:1.14;letter-spacing:-.01em;font-size:clamp(20px,4.2vw,27px)}
+    .accent{color:var(--magenta)}
+    .gold{color:var(--amber)}
+    .lead{color:var(--ink-2);font-size:clamp(15px,3.4vw,17.5px);line-height:1.72;max-width:66ch}
+    .jp-accent{font-family:var(--jp-serif);color:var(--magenta);font-weight:700}
+    section{position:relative;z-index:2}
+
+    .eyebrow{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--magenta);display:flex;align-items:center;gap:11px}
+    .db{display:none}
+    @media(min-width:880px){.db{display:inline}}
+
+    .btn{font-family:var(--body);font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+      padding:15px 26px;border-radius:var(--radius);border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+      transition:transform .22s cubic-bezier(.16,1,.3,1),box-shadow .22s,background .22s,border-color .22s;white-space:nowrap}
+    .btn-primary{background:var(--magenta);color:#1B1B1B}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px var(--magenta-glow)}
+    .btn-ghost{background:transparent;color:var(--white);border-color:var(--border-hi)}
+    .btn-ghost:hover{border-color:var(--magenta-soft);transform:translateY(-2px)}
+
+    .topbar{position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:50;display:flex;align-items:center;
+      transition:background .35s,backdrop-filter .35s,border-color .35s;border-bottom:1px solid transparent}
+    .topbar.scrolled{background:rgba(20,20,20,.86);backdrop-filter:blur(20px);border-bottom-color:var(--border)}
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:11px;height:24px}
+    .brand svg{height:20px;width:auto}
+    .brand .tag{display:none;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);padding-left:12px;border-left:1px solid var(--border)}
+    .nav-links{display:none;align-items:center;gap:20px}
+    .nav-links a{font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--gray);transition:color .2s}
+    .nav-links a:hover{color:var(--white)}
+    @media(min-width:1180px){.nav-links{display:flex}}
+    @media(min-width:880px){.brand .tag{display:inline-block}}
+
+    /* ===== HERO / COVER ===== */
+    #window{position:relative;padding-top:calc(var(--nav-h) + 56px);padding-bottom:40px;overflow:hidden}
+    .hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+    .hero-scene{position:absolute;top:0;left:0;right:0;z-index:0;pointer-events:none;
+      height:clamp(520px,80vh,860px);
+      background:url('assets/hero-clay.webp') center top/cover no-repeat;
+      -webkit-mask-image:linear-gradient(180deg,#000 0,#000 52%,transparent 100%);
+      mask-image:linear-gradient(180deg,#000 0,#000 52%,transparent 100%)}
+    @media(max-width:619px){.hero-scene{background-position:74% top}}
+    .hero-veil{position:absolute;inset:0;z-index:1;pointer-events:none;
+      background:linear-gradient(90deg,rgba(18,18,18,.9) 0%,rgba(18,18,18,.68) 26%,rgba(18,18,18,.3) 48%,rgba(18,18,18,0) 70%),
+        linear-gradient(180deg,rgba(18,18,18,.55) 0%,rgba(18,18,18,0) 24%,rgba(18,18,18,0) 62%,rgba(18,18,18,.6) 100%)}
+    @media(max-width:619px){.hero-veil{background:linear-gradient(180deg,rgba(18,18,18,.6) 0%,rgba(18,18,18,.24) 28%,rgba(18,18,18,.34) 60%,rgba(18,18,18,.74) 100%)}}
+    .hero-grid{position:absolute;inset:0;
+      background-image:linear-gradient(rgba(var(--magenta-rgb),.045) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--magenta-rgb),.045) 1px,transparent 1px);
+      background-size:60px 60px;
+      -webkit-mask-image:radial-gradient(ellipse 90% 70% at 60% 20%,#000 10%,transparent 92%);
+      mask-image:radial-gradient(ellipse 90% 70% at 60% 20%,#000 10%,transparent 92%)}
+    .cover{position:relative;z-index:3}
+    .cover .doc-tag{margin-bottom:24px}
+    .cover h1{margin:16px 0 22px}
+    .cover .lead{margin-bottom:32px;max-width:58ch;font-size:clamp(16px,3.6vw,18.5px);color:var(--ink-2)}
+    .cover .lead b{color:var(--white);font-weight:700}
+    .cover-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:40px}
+
+    .doc-meta{display:grid;grid-template-columns:1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden;max-width:760px;margin-bottom:36px}
+    .doc-meta .cell{background:var(--bg);padding:18px 20px}
+    .doc-meta .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin-bottom:7px}
+    .doc-meta .v{font-family:var(--display);font-weight:700;font-size:15px;line-height:1.3}
+    .doc-meta .v .jp{font-family:var(--body);color:var(--magenta);font-size:12px;display:block;margin-top:3px;letter-spacing:.01em}
+    @media(min-width:760px){.doc-meta{grid-template-columns:repeat(3,1fr)}}
+
+    /* ===== GENERIC SECTION ===== */
+    .sec{padding:76px 0;position:relative}
+    .sec-head{max-width:820px;margin-bottom:38px}
+    .sec-head .eyebrow{margin-bottom:20px}
+    .sec-head h2{margin-bottom:16px}
+    .sec.alt{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    @media(min-width:880px){.sec{padding:100px 0}}
+
+    /* ===== STAT STRIP ===== */
+    .stat-strip{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden}
+    .stat-strip.cols-3{grid-template-columns:1fr 1fr}
+    .stat{background:var(--bg);padding:28px 22px;text-align:left}
+    .stat .n{font-family:var(--display);font-weight:700;font-size:clamp(28px,6.4vw,42px);color:var(--magenta);line-height:1;letter-spacing:-.03em}
+    .stat .l{font-family:var(--body);font-size:12.5px;letter-spacing:0;color:var(--gray);margin-top:14px;line-height:1.62}
+    @media(min-width:760px){.stat-strip{grid-template-columns:repeat(4,1fr)}.stat-strip.cols-3{grid-template-columns:repeat(3,1fr)}}
+
+    /* ===== QUOTE / HOOK CARD ===== */
+    .hook-card{position:relative;border:1px solid var(--border-hi);border-radius:var(--radius-card);
+      background:linear-gradient(165deg,var(--surface-2),var(--surface));padding:clamp(26px,5vw,40px);overflow:hidden}
+    .hook-card::before{content:'';position:absolute;inset:0;background:linear-gradient(150deg,var(--magenta-dim),transparent 55%);pointer-events:none}
+    .hook-card .label{position:relative;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--hanko);display:flex;align-items:center;gap:10px;margin-bottom:20px}
+    .hook-card .label::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--hanko);box-shadow:0 0 0 4px rgba(229,50,46,.16)}
+    .hook-card .en-quote{position:relative;font-weight:300;font-size:clamp(16px,2.3vw,19px);line-height:1.6;color:#fff;font-style:italic;margin-bottom:16px;padding-left:16px;border-left:2px solid var(--magenta-soft)}
+    .hook-card cite{position:relative;display:block;margin-top:18px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--gray);font-style:normal}
+
+    /* ===== CARDS ===== */
+    .cardgrid{display:grid;grid-template-columns:1fr;gap:14px}
+    @media(min-width:680px){.cardgrid.two{grid-template-columns:repeat(2,1fr)}}
+    .gcard{border:1px solid var(--border);border-radius:var(--radius-card);background:var(--surface);padding:26px 24px;
+      transition:border-color .3s,transform .35s cubic-bezier(.16,1,.3,1);position:relative;overflow:hidden}
+    .gcard:hover{border-color:var(--magenta-soft);transform:translateY(-3px)}
+    .gcard .gn{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta);margin-bottom:16px}
+    .gcard .gnum{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--magenta-soft);color:var(--magenta);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:16px;line-height:1;margin-bottom:16px}
+    .gcard h3{font-family:var(--display);font-size:18px;font-weight:700;line-height:1.22;margin-bottom:9px}
+    .gcard p{color:var(--gray);font-size:14px;line-height:1.62}
+    .gcard p b{color:var(--ink-2);font-weight:700}
+
+    .split{display:grid;grid-template-columns:1fr;gap:16px;margin-top:36px}
+    @media(min-width:760px){.split{grid-template-columns:1fr 1fr}}
+    .split .panel{border:1px solid var(--border);border-radius:var(--radius-card);padding:28px 26px;background:var(--bg)}
+    .split .panel.hi{background:linear-gradient(160deg,var(--magenta-dim),transparent 70%);border-color:var(--magenta-soft)}
+    .split .panel .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin-bottom:14px}
+    .split .panel h3{font-family:var(--display);font-size:21px;font-weight:700;line-height:1.2;margin-bottom:12px}
+    .split .panel p{color:var(--ink-2);font-size:14.5px;line-height:1.66}
+    .sec.alt .split .panel{background:var(--surface-2)}
+
+    .callout{border:1px solid var(--border-hi);border-radius:var(--radius-card);background:linear-gradient(160deg,var(--magenta-dim),transparent 65%);padding:26px 28px}
+    .callout p{color:var(--ink-2);font-size:15.5px;line-height:1.68}
+    .callout p b{color:#fff;font-weight:700}
+
+    /* ===== TABLE ===== */
+    .tbl-wrap{border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden;overflow-x:auto;-webkit-overflow-scrolling:touch}
+    table.ct{width:100%;border-collapse:collapse;min-width:640px}
+    table.ct th,table.ct td{text-align:left;padding:15px 18px;border-bottom:1px solid var(--border);vertical-align:top}
+    table.ct thead th{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);background:var(--surface-2);font-weight:700}
+    table.ct tbody tr{transition:background .2s}
+    table.ct tbody tr:hover{background:rgba(255,255,255,.02)}
+    table.ct tbody tr:last-child td{border-bottom:0}
+    table.ct .brand-c{font-family:var(--display);font-weight:700;font-size:15px;color:#fff}
+    table.ct td{font-size:13.5px;color:var(--gray);line-height:1.55}
+    table.ct .note-sm{font-size:12px;color:var(--gray-2);display:block;margin-top:3px}
+    .pill{display:inline-block;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;border:1px solid var(--border-hi);color:var(--ink-2);white-space:nowrap}
+    .pill.core{border-color:var(--magenta-soft);color:var(--magenta)}
+    .pill.p2{border-color:rgba(255,204,68,.42);color:var(--amber)}
+    .pill.p3{border-color:rgba(91,123,255,.5);color:var(--blue)}
+    .pill.p4{border-color:var(--border-hi);color:var(--gray)}
+    .pill.ok{border-color:rgba(94,200,122,.45);color:var(--green)}
+    .pill.warn{border-color:rgba(255,204,68,.42);color:var(--amber)}
+    .pill.no{border-color:rgba(229,50,46,.45);color:var(--hanko)}
+
+    /* ===== DIAGRAMS (shared shell) ===== */
+    .jpx{font-family:var(--jp)}
+    .dg{--dg-bg:var(--surface);border:1px solid var(--border);border-radius:var(--radius-card);background:var(--dg-bg);padding:clamp(22px,4vw,36px);position:relative;overflow:hidden}
+    .sec.alt .dg{--dg-bg:var(--bg)}
+    .dg-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+    .dg-title{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--magenta)}
+    .dg-jp{font-family:var(--jp-serif);font-weight:700;color:var(--gray);font-size:12.5px;letter-spacing:.06em}
+    .dg-caption{margin-top:30px;padding-top:18px;border-top:1px dashed var(--border);font-size:13.5px;color:var(--gray);line-height:1.66}
+    .dg-caption b{color:var(--ink-2)}
+
+    /* ===== THE FORK (two lanes + red line) ===== */
+    .fork{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:860px){.fork{grid-template-columns:1fr 1fr}}
+    .lane{border:1px solid var(--border);border-radius:var(--radius-card);background:var(--surface-2);padding:26px 24px;display:flex;flex-direction:column}
+    .lane.pick{border-color:var(--magenta-soft);background:linear-gradient(165deg,var(--magenta-dim),var(--surface-2) 62%)}
+    .lane .lk{font-family:var(--mono);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--gray);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+    .lane .lk .jp{font-family:var(--jp-serif);letter-spacing:.04em;text-transform:none}
+    .lane.pick .lk{color:var(--magenta)}
+    .lane h3{font-family:var(--display);font-size:20px;font-weight:700;margin-bottom:4px}
+    .lane .sub{font-size:12.5px;color:var(--gray);margin-bottom:18px;line-height:1.55}
+    .lane .row{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:10px 0;border-top:1px dashed var(--border);font-size:13px;line-height:1.55}
+    .lane .row .rk{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-2);padding-top:2px}
+    .lane .row .rv{color:var(--ink-2)}
+    .lane .row .rv b{color:#fff;font-weight:700}
+    .lane .verdict{margin-top:auto;padding-top:16px;font-size:12.6px;color:var(--gray);line-height:1.6}
+    .lane .verdict b{color:var(--ink-2)}
+    .redline{margin-top:16px;border:1px solid rgba(229,50,46,.4);border-radius:var(--radius-card);background:linear-gradient(160deg,rgba(229,50,46,.08),transparent 60%);padding:20px 24px;display:flex;gap:14px;align-items:flex-start}
+    .redline .ri{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:2px solid var(--hanko);color:var(--hanko);display:flex;align-items:center;justify-content:center;font-family:var(--jp-serif);font-weight:700;font-size:13px}
+    .redline p{font-size:13.5px;color:var(--ink-2);line-height:1.6}
+    .redline p b{color:var(--hanko);font-weight:700}
+    .redline + .dg-caption{margin-top:20px;padding-top:14px}
+
+    /* ===== FLOW (metro-line journey) ===== */
+    .flow{--cols:6;position:relative;list-style:none;display:grid;grid-template-columns:1fr;gap:28px;margin:0;padding:0}
+    .flow::before{content:'';position:absolute;left:26px;top:28px;bottom:28px;width:2px;z-index:0;
+      background:linear-gradient(180deg,rgba(var(--magenta-rgb),.14),var(--magenta-soft) 55%,var(--magenta))}
+    .flow.to-hanko::before{background:linear-gradient(180deg,rgba(var(--magenta-rgb),.14),var(--magenta-soft) 55%,rgba(229,50,46,.85))}
+    .fnode{position:relative;z-index:1;display:grid;grid-template-columns:54px 1fr;gap:16px;align-items:start}
+    .fnode .fi{width:54px;height:54px;border-radius:50%;background:var(--surface-2);border:1px solid var(--magenta-soft);color:var(--magenta);display:flex;align-items:center;justify-content:center;position:relative;flex:0 0 auto}
+    .fnode .fi svg{width:22px;height:22px}
+    .fnode .fn{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gray);margin-bottom:6px}
+    .fnode h4{font-family:var(--display);font-size:14.5px;font-weight:700;line-height:1.25;margin-bottom:6px}
+    .fnode .fd{font-size:12.4px;color:var(--gray);line-height:1.55}
+    .fnode .fd b{color:var(--ink-2);font-weight:700}
+    .fnode.hot .fi{background:var(--magenta);border-color:var(--magenta);color:#1B1B1B;box-shadow:0 0 28px var(--magenta-glow)}
+    .fnode.hot h4{color:var(--magenta)}
+    .fnode.hanko .fi{border:2px solid var(--hanko);color:var(--hanko);font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.04em;box-shadow:0 0 24px rgba(229,50,46,.2)}
+    .fnode.hanko h4{color:var(--hanko)}
+    .fnode.grn .fi{border:2px solid var(--green);color:var(--green);box-shadow:0 0 24px rgba(94,200,122,.2)}
+    .fnode.grn h4{color:var(--green)}
+    .fnode:last-child::after{content:'';position:absolute;left:23px;top:54px;bottom:0;width:8px;background:var(--dg-bg)}
+    @media(min-width:880px){
+      .fnode:last-child::after{display:none}
+      .flow{grid-template-columns:repeat(var(--cols),1fr);gap:0}
+      .flow::before{left:calc(50%/var(--cols));right:calc(50%/var(--cols));top:27px;bottom:auto;width:auto;height:2px;
+        background:linear-gradient(90deg,rgba(var(--magenta-rgb),.14),var(--magenta-soft) 55%,var(--magenta))}
+      .flow.to-hanko::before{background:linear-gradient(90deg,rgba(var(--magenta-rgb),.14),var(--magenta-soft) 55%,rgba(229,50,46,.85))}
+      .fnode{display:block;text-align:center;padding:0 10px}
+      .fnode .fi{margin:0 auto 16px}
+    }
+
+    /* ===== CHARTS ===== */
+    .chart-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .chart{min-width:620px;width:100%;height:auto}
+    .chart text{font-family:var(--mono);font-size:8.2px;font-weight:400;letter-spacing:.02em;fill:var(--gray);text-transform:uppercase}
+    .chart.g860 text{font-size:9.3px}
+    .chart .lab-hi{fill:#fff}
+    .chart .lab-mag{fill:var(--magenta)}
+    .chart .lab-amber{fill:var(--amber)}
+    .chart .lab-blue{fill:var(--blue)}
+    .chart .lab-green{fill:var(--green)}
+    .chart .lab-red{fill:var(--hanko)}
+    .chart .lab-note{fill:var(--gray-2)}
+    .chart .lab-jp{font-family:var(--jp);font-size:10px}
+
+    /* ===== PHASES ===== */
+    .phases{display:grid;grid-template-columns:1fr;gap:16px;margin-top:6px}
+    @media(min-width:680px){.phases{grid-template-columns:repeat(2,1fr)}}
+    @media(min-width:1080px){.phases{grid-template-columns:repeat(3,1fr)}}
+    .phase{border:1px solid var(--border);border-radius:var(--radius-card);background:var(--surface);padding:26px 24px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+    .phase::before{content:'';position:absolute;left:0;top:0;width:100%;height:3px;background:var(--phase-c,var(--magenta))}
+    .phase.core::before{background:var(--magenta)}
+    .phase.p2::before{background:var(--amber)}
+    .phase.p3::before{background:var(--blue)}
+    .phase .pk{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta);margin-bottom:9px}
+    .phase.p2 .pk{color:var(--amber)}
+    .phase.p3 .pk{color:var(--blue)}
+    .phase h3{font-family:var(--display);font-size:20px;font-weight:700;line-height:1.16;margin-bottom:5px}
+    .phase .pw{font-family:var(--mono);font-size:10.5px;color:var(--gray);margin-bottom:16px;letter-spacing:.03em;text-transform:uppercase;font-style:italic}
+    .phase ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+    .phase li{position:relative;padding-left:18px;font-size:12.8px;color:var(--ink-2);line-height:1.5}
+    .phase li::before{content:'';position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--magenta-soft)}
+    .phase.p2 li::before{background:rgba(255,204,68,.5)}
+    .phase.p3 li::before{background:rgba(91,123,255,.55)}
+
+    /* ===== PRICING TIERS ===== */
+    .tiers{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:28px}
+    @media(min-width:700px){.tiers{grid-template-columns:1fr 1fr}}
+    @media(min-width:1020px){.tiers{grid-template-columns:repeat(3,1fr)}}
+    .tier{border:1px solid var(--border);border-radius:var(--radius-card);background:var(--surface);padding:26px 24px;display:flex;flex-direction:column}
+    .tier.rec{border-color:var(--magenta-soft);background:linear-gradient(165deg,var(--magenta-dim),var(--surface) 60%)}
+    .tier .tag{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px;flex-wrap:wrap}
+    .tier h3{font-family:var(--display);font-size:19px;font-weight:700;margin-bottom:6px}
+    .tier .sub{font-size:12.5px;color:var(--gray);margin-bottom:20px;line-height:1.5}
+    .tier .tick{list-style:none;display:flex;flex-direction:column;gap:9px;margin:0 0 22px}
+    .tier .tick li{position:relative;padding-left:21px;font-size:12.8px;color:var(--ink-2);line-height:1.5}
+    .tier .tick li::before{content:'✓';position:absolute;left:0;top:0;font-family:var(--mono);font-size:11px;font-weight:700;color:var(--magenta)}
+    .tier .tick li.carry{padding-left:0;color:var(--gray);font-size:12.4px}
+    .tier .tick li.carry::before{content:none}
+    .tier .tick li.carry b{color:var(--ink-2);font-weight:700}
+    .tier .money{margin-top:auto}
+    .tier .line{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--border);gap:10px}
+    .tier .line:last-of-type{border-bottom:none}
+    .tier .line .lbl{font-size:12.8px;color:var(--ink-2)}
+    .tier .line .amt{font-family:var(--display);font-weight:700;font-size:14px;color:#fff;white-space:nowrap}
+    .tier .total{margin-top:16px;padding-top:16px;border-top:1px solid var(--border-hi);display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+    .tier .total .lbl{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gray)}
+    .tier .total .amt{font-family:var(--display);font-weight:700;font-size:clamp(21px,2.6vw,26px);color:var(--magenta);letter-spacing:-.02em;text-align:right}
+    .tier .total .amt small{display:block;font-family:var(--mono);font-weight:400;font-size:10.5px;letter-spacing:.02em;color:var(--gray);text-transform:uppercase;margin-top:4px}
+
+    /* ===== WHY-CFM CHECK LIST ===== */
+    .checklist{list-style:none;display:flex;flex-direction:column;gap:13px}
+    .checklist li{position:relative;padding-left:20px;font-size:14px;color:var(--ink-2);line-height:1.55}
+    .checklist li::before{content:'';position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:1px;background:var(--magenta)}
+    .checklist li b{color:#fff;font-weight:700}
+
+    /* recommendation block */
+    .reco{border-left:2px solid var(--magenta);padding:6px 0 6px 26px;margin-top:8px}
+    .reco p{font-size:clamp(16px,2.4vw,19px);line-height:1.66;color:var(--ink-2)}
+    .reco p b{color:#fff;font-weight:700}
+
+    /* steps (next) */
+    .steps{display:grid;grid-template-columns:1fr;gap:28px;margin-top:34px;position:relative}
+    @media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr);gap:26px}
+      .steps::before{content:'';position:absolute;top:18px;left:18px;right:calc(100%/6);height:1px;background:var(--border-hi);z-index:0}}
+    .step-row{position:relative;z-index:1}
+    .step-num{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--magenta-soft);color:var(--magenta);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:16px;line-height:1;background:var(--bg);margin-bottom:16px}
+    .step-row .sn{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta)}
+    .step-row h3{font-family:var(--display);font-size:19px;font-weight:700;margin:7px 0 6px}
+    .step-row p{color:var(--gray);font-size:14px;line-height:1.62}
+    .step-row p b{color:var(--ink-2)}
+
+    .pill-strip{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+
+    /* ===== CTA ===== */
+    .cta-shell{position:relative;overflow:hidden;background:#151313}
+    .cta-art{position:absolute;inset:0;z-index:0;pointer-events:none}
+    .cta-shell.bg-ready .cta-art{background:url('assets/cta-clay-waves.webp') center bottom/cover no-repeat}
+    .cta-art::after{content:'';position:absolute;inset:0;
+      background:radial-gradient(circle at 50% 49%,rgba(0,0,0,.2) 0%,rgba(0,0,0,.46) 44%,rgba(0,0,0,.7) 100%),linear-gradient(180deg,rgba(15,15,15,.4) 0%,rgba(15,15,15,.18) 42%,rgba(15,15,15,.46) 100%)}
+    #cta-band{position:relative;text-align:center;padding:110px 0 118px}
+    .cta-inner{position:relative;z-index:3;max-width:680px;margin:0 auto}
+    .cta-inner .jp{font-family:var(--jp-serif);font-weight:700;color:var(--magenta);font-size:15px;letter-spacing:.04em;display:block;margin-bottom:16px}
+    .cta-inner p{color:var(--ink-2);font-size:16px;margin:16px auto 28px;max-width:50ch}
+
+    footer{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.1);padding:44px 0;background:transparent}
+    .foot-inner{display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center}
+    .foot-inner svg{height:22px;width:auto}
+    .foot-jp{font-family:var(--jp-serif);font-weight:700;color:var(--gray);font-size:13px;letter-spacing:.04em}
+    .foot-note{font-size:12px;color:var(--gray);max-width:none;width:100%;text-align:left;line-height:1.65}
+    .foot-copy{font-family:var(--mono);font-size:11px;color:var(--gray-2);letter-spacing:.04em;text-transform:uppercase}
+
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+    .reveal.in{opacity:1;transform:none}
+    .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+    /* ===== REVIEW PASS: label + type consistency =====
+       Standard IBM Plex label: 14px / uppercase / 2% tracking / weight 500. Colors stay per context. */
+    .eyebrow,.dg-title,.dg-jp,table.ct thead th,.doc-meta .k,.gcard .gn,.split .panel .k,.phase .pk,.step-row .sn,.tier .total .lbl{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.02em;text-transform:uppercase}
+    .eyebrow,.dg-title,.dg-jp,.gcard .gn,.split .panel .k,.phase .pk,.step-row .sn{letter-spacing:.06em}
+    .dg-jp{color:var(--gray)}
+    .gcard p{font-size:15px}
+    .tier h3{font-size:24px}
+    .fnode .fn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--magenta-soft);color:var(--magenta);font-family:var(--display);font-size:16px;font-weight:700;letter-spacing:0;margin-bottom:12px}
+    .stat .n .to{font-family:var(--mono);font-size:.4em;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--gray)}
+    .hang{text-indent:-.42em}
+    .src{display:block;margin-top:10px;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--gray-2)}
+    @media(min-width:880px){
+      .flow.rows2{row-gap:48px}
+      .flow.rows2::after{content:'';position:absolute;left:calc(50%/var(--cols));right:calc(50%/var(--cols));top:calc(50% + 51px);height:2px;background:linear-gradient(90deg,rgba(var(--magenta-rgb),.14),var(--magenta-soft) 55%,var(--magenta))}
+    }
+    .callout.gold{border-color:rgba(255,204,68,.55);background:linear-gradient(160deg,rgba(255,204,68,.16),rgba(255,204,68,.03) 45%,transparent 75%)}
+    .callout.gold h3{font-family:var(--display);font-size:19px;font-weight:700;color:var(--amber);margin-bottom:12px}
+    .callout.gold ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+    .callout.gold li{position:relative;padding-left:20px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
+    .callout.gold li::before{content:'';position:absolute;left:0;top:10px;width:4px;height:4px;border-radius:1px;background:var(--amber)}
+
+    .petal{position:fixed;top:-12vh;width:20px;height:20px;z-index:0;pointer-events:none;opacity:0;
+      background:center/contain no-repeat url('assets/sakura-flower-clay-128.png');
+      filter:saturate(1.02) drop-shadow(0 2px 5px rgba(0,0,0,.28)) drop-shadow(0 0 4px rgba(var(--magenta-rgb),.1)) blur(var(--blur,.2px));
+      transform:translate3d(0,-12vh,0) rotate(var(--r0,0deg)) scale(var(--scale,1));
+      animation:fall var(--dur,18s) cubic-bezier(.4,.1,.6,.9) var(--delay,0s) infinite;will-change:transform,opacity}
+    @keyframes fall{
+      0%{transform:translate3d(0,-12vh,0) rotate(var(--r0,0deg)) scale(var(--scale,1));opacity:0}
+      6%{opacity:var(--op,.2)}
+      88%{opacity:var(--op,.2)}
+      100%{transform:translate3d(var(--drift,8vw),115vh,0) rotate(calc(var(--r0,0deg) + var(--spin,180deg))) scale(var(--scale,1));opacity:0}
+    }
+
+    /* ===== US REBUILD: reskin + CFM footer ===== */
+    .hero-scene{display:none !important}
+    #window .hero-grid{-webkit-mask-image:radial-gradient(ellipse 80% 70% at 62% 8%,#000 8%,transparent 86%);mask-image:radial-gradient(ellipse 80% 70% at 62% 8%,#000 8%,transparent 86%)}
+    #window::before{content:'';position:absolute;top:-10%;right:-6%;width:70%;height:120%;z-index:0;pointer-events:none;
+      background:radial-gradient(ellipse 52% 46% at 68% 26%,rgba(var(--magenta-rgb),.16),transparent 70%)}
+    .hero-veil{background:linear-gradient(180deg,rgba(18,18,18,.35) 0%,rgba(18,18,18,0) 30%,rgba(18,18,18,0) 62%,rgba(18,18,18,.5) 100%)}
+    /* IBM Plex Sans label tracking */
+    .eyebrow,.dg-title,.dg-jp,.gcard .gn,.split .panel .k,.phase .pk,.step-row .sn{letter-spacing:.06em}
+    /* System card labels: circled number inline with the label */
+    .gcard .gn.gnrow{display:flex;align-items:center;gap:11px;margin-bottom:16px}
+    .gnbadge{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--magenta-soft);color:var(--magenta);font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:0;flex:0 0 auto}
+    .stat .n .to{letter-spacing:.02em}
+    /* CTA: dark magenta glow, no image */
+    .cta-shell{background:#151317}
+    .cta-shell.bg-ready .cta-art,.cta-art{background:radial-gradient(ellipse 60% 60% at 50% 40%,rgba(var(--magenta-rgb),.16),transparent 68%)}
+    .cta-art::after{background:radial-gradient(circle at 50% 45%,rgba(0,0,0,.1) 0%,rgba(0,0,0,.4) 55%,rgba(0,0,0,.72) 100%)}
+    /* CFM-style footer */
+    footer{border-top:1px solid var(--border);padding:40px 0;background:var(--bg)}
+    .foot-legal{max-width:none;width:100%;font-size:11.5px;color:var(--gray);line-height:1.6;margin-bottom:26px;padding-bottom:24px;border-bottom:1px solid var(--border)}
+    .cfm-foot{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+    .cfm-foot .flogo{display:flex;align-items:center;height:24px}
+    .cfm-foot .flogo svg{height:20px;width:auto}
+    .cfm-foot .fcopy{font-family:var(--mono);font-size:11px;color:var(--gray-2);letter-spacing:.04em}
+    .cfm-foot .flinks{display:flex;gap:22px;list-style:none;flex-wrap:wrap;justify-content:flex-end}
+    .cfm-foot .flinks a{font-family:var(--mono);font-size:11px;letter-spacing:.04em;color:var(--gray);transition:color .2s}
+    .cfm-foot .flinks a:hover{color:var(--white)}
+    @media(max-width:720px){.cfm-foot{flex-direction:column;text-align:center;gap:18px}.cfm-foot .flinks{justify-content:center}.cfm-foot .fcopy{order:3}}
+    /* ===== MODA SUTRA additions on the Valencia system ===== */
+    /* gold as a secondary accent, used sparingly */
+    :root{--gold:#D9B45B;--gold-soft:rgba(217,180,91,.5);--gold-dim:rgba(217,180,91,.1)}
+    .accent-gold{color:var(--gold)}
+    .pill.goldp{border-color:var(--gold-soft);color:var(--gold)}
+    .chart .lab-gold{fill:var(--gold)}
+
+    /* phase chips in section eyebrows (never red) */
+    .pchip{display:inline-flex;align-items:center;font-family:var(--mono);font-weight:600;font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;border:1px solid var(--magenta-soft);color:var(--magenta)}
+    .pchip.p2{border-color:var(--gold-soft);color:var(--gold)}
+
+    /* diagnosis table: pill always on its own line */
+    table.ct td .pill.pill-below{display:block;width:-moz-fit-content;width:fit-content;margin-top:9px}
+
+    /* left-aligned handoff diagram (never centered, one medallion per node) */
+    .flow.left{grid-template-columns:1fr;gap:22px}
+    .flow.left::before{display:none}
+    .flow.left .fnode{display:block;text-align:left;padding:0}
+    .flow.left .fnode .fn{display:inline-flex;margin:0 0 12px}
+    .flow.left .fnode h4{font-size:16px;margin-bottom:8px}
+    .flow.left .fnode .fd{font-size:13.5px}
+    @media(min-width:880px){.flow.left{grid-template-columns:repeat(3,1fr);gap:30px}}
+
+    /* build cards: circled-number medallion at the top */
+    .gcard .gnum.small{width:34px;height:34px;font-size:15px}
+
+    /* redline as bullet points */
+    .redline ul{list-style:none;display:flex;flex-direction:column;gap:8px;margin:8px 0 0;padding:0}
+    .redline li{position:relative;padding-left:16px;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+    .redline li::before{content:'';position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:1px;background:var(--hanko)}
+    .redline li b{color:#fff;font-weight:700}
+
+    /* market explainer callout */
+    .explain{border:1px solid var(--border-hi);border-radius:var(--radius-card);background:linear-gradient(160deg,var(--surface-2),var(--surface));padding:24px 26px;margin-bottom:24px}
+    .explain .k{font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--magenta);margin-bottom:12px}
+    .explain p{color:var(--ink-2);font-size:15px;line-height:1.7}
+    .explain p b{color:#fff;font-weight:700}
+
+    /* pricing: line-item groups inside a tier */
+    .tier .grp{font-family:var(--mono);font-weight:600;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);margin:6px 0 4px}
+    .tier .grp.mo{margin-top:14px}
+  </style>
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+    <div class="wrap">
+      <a class="brand" href="#window" aria-label="CyberForge Media">
+        <svg viewBox="0 0 1150.11 218.1" fill="white" aria-hidden="true">
+          <g>
+            <path d="M328.86,74.84c-24.13,0-39.99,18.62-39.99,41.37s15.34,41.37,40.16,41.37c14.31,0,24.13-5.34,34.48-16.38l15,13.1c-11.03,14.48-28.62,23.96-49.47,23.96-37.23,0-63.44-26.2-63.44-62.06s26.72-62.06,63.09-62.06c19.31,0,35.34,8.79,46.37,20.69l-14.14,14.14c-8.45-8.1-18.44-14.14-32.06-14.14Z"/>
+            <path d="M410.4,168.96l-38.27-76.02h23.96l25.86,52.06,23.62-52.06h23.1l-56.71,122.39h-23.1l21.55-46.37Z"/>
+            <path d="M500.73,98.8c7.07-5,15-7.58,23.96-7.58,22.58,0,40.68,17.93,40.68,43.44s-18.27,43.61-41.03,43.61c-10.52,0-18.96-3.62-25.34-8.96v7.24h-20.69V54.16h22.41v44.65ZM521.24,111.56c-8.1,0-14.82,3.28-20.51,9.83v26.72c4.83,6.03,11.72,9.83,20.17,9.83,12.07,0,22.06-9.48,22.06-23.27s-9.83-23.1-21.72-23.1Z"/>
+            <path d="M618.12,178.27c-24.65,0-43.09-17.24-43.09-43.44,0-23.27,15.17-43.61,40.68-43.61,24.13,0,39.47,19.48,39.47,42.75,0,2.41-.17,4.48-.52,6.38h-58.09c1.38,11.72,10.69,18.96,22.75,18.96,9.65,0,17.07-5,21.38-9.14l12.41,13.1c-8.45,9.65-21.38,15-34.99,15ZM615.71,109.66c-10.34,0-17.24,7.07-18.44,15.17h35.51c-.69-8.1-6.9-15.17-17.07-15.17Z"/>
+            <path d="M715.18,112.08c-8.27,0-17.07,3.62-22.41,11.89v52.58h-22.41v-83.61h21.55v8.45c5-6.21,13.96-9.65,24.31-9.65,2.24,0,4.48.17,6.72.69v20.17c-2.24-.52-4.48-.52-7.76-.52Z"/>
+            <path d="M759.65,101.56h38.79v20.69h-38.79v54.3h-23.27V55.88h72.4v20.69h-49.13v25Z"/>
+            <path d="M852.57,91.22c25.17,0,43.96,19.48,43.96,43.61s-18.79,43.44-43.96,43.44-43.96-19.31-43.96-43.44,18.79-43.61,43.96-43.61ZM852.57,157.93c13.1,0,21.55-10.52,21.55-23.1s-8.45-23.27-21.55-23.27-21.55,10.86-21.55,23.27,8.45,23.1,21.55,23.1Z"/>
+            <path d="M956.52,112.08c-8.27,0-17.07,3.62-22.41,11.89v52.58h-22.41v-83.61h21.55v8.45c5-6.21,13.96-9.65,24.31-9.65,2.24,0,4.48.17,6.72.69v20.17c-2.24-.52-4.48-.52-7.76-.52Z"/>
+            <path d="M1055.64,169.31c0,15.17-2.59,23.96-7.58,31.03-7.58,10.52-21.03,16.72-37.06,16.72s-31.72-7.41-40.16-17.24l13.45-13.79c4.48,3.96,12.93,11.2,26.72,11.2,7.41,0,13.1-2.07,17.07-6.72,3.45-3.96,5.17-8.79,5.17-19.82-6.03,4.65-13.96,7.58-23.62,7.58-22.75,0-41.03-18.1-41.03-43.61s18.1-43.44,40.68-43.44c9.83,0,18.27,2.93,25.68,8.96v-7.24h20.69v76.37ZM1013.06,157.93c8.45,0,15.34-3.79,20.17-9.83v-26.72c-5.69-6.55-12.41-9.83-20.51-9.83-11.89,0-21.72,9.83-21.72,23.1s10,23.27,22.06,23.27Z"/>
+            <path d="M1113.05,178.27c-24.65,0-43.1-17.24-43.1-43.44,0-23.27,15.17-43.61,40.68-43.61,24.13,0,39.47,19.48,39.47,42.75,0,2.41-.17,4.48-.52,6.38h-58.09c1.38,11.72,10.69,18.96,22.75,18.96,9.65,0,17.07-5,21.38-9.14l12.41,13.1c-8.45,9.65-21.38,15-34.99,15ZM1110.63,109.66c-10.34,0-17.24,7.07-18.44,15.17h35.51c-.69-8.1-6.9-15.17-17.07-15.17Z"/>
+          </g>
+          <path fill="#FF00FF" d="M244.26,97.01c0,70.84-50.99,119.37-110.64,121.01C57.54,220.1,19.76,181.68,0,127.12c17.75-1.85,32.99-6.94,39.67-22.19-24.25-25.34-3.95-43.84-32.41-82.36,27.04,4.93,58.56,4.86,78.5,16.34,3.03-1.21,6.12-2.29,9.23-3.23-1.18-8.53-1.17-19.45.23-24.81,1.98,2.62,4.53,4.72,6.29,5.88.99-4.98,2.95-12.1,4.69-16.75,7.72,21.36,22.96,30.71,42.27,31.99,21.02-18.8,47.27-25.86,74.47-24.14-4.74,6.35-9.94,16.48-8.37,31.01,2.09,19.42-5.47,31.55-7.68,35.44,2.43,17.38,10.52,19.02,24.56,17.84,0,2.08-.89,5.17-1.61,7.05,4.47-.31,11.52-1.51,14.42-2.18Z"/>
+          <g fill="black">
+            <path d="M200.1,65.68c9.89-18.96-.13-31.14,7.2-47.44-15.98.4-36.32,7.93-47.91,17.86,19.71,3.04,36.73,15.16,40.71,29.57Z"/>
+            <path d="M214.28,107.81c1.81-1.16,4.17-3.7,4.74-6.19-12.78-.55-16.58-7.68-20.97-22.14-7.98-26.26-26.15-33.1-44.36-36.45-16.85-3.1-33.41-3.62-43.75-19.26-1.23,4.39-.59,10.34,1.88,14.77-2.52-1.28-4.76-2.93-6.88-4.91-.07,5.17,2.35,12.08,9.56,15.34-6.64.4-10.2-1.29-13.7-4.54-5.22,1.4-10.52,3.27-15.86,5.71-16.26-11.33-40.37-10.87-60.35-15.57,14.09,22.45,6.84,46.06,18.77,59.46,7.7-9.81,4.07-33.05-.37-40.81,9.56.76,17.86,5.79,21.25,12.22-8.23,6.56-11.28,15.45-13.5,35.75-1.97,18.05-19.29,30.04-33.49,32.77,7.74,10.45,17.31,16.09,28.92,20.62-4.66,1.56-11.81,1.38-17.88.33,18.07,35.8,65.08,54.35,104.73,51.94,48.82-2.97,93.12-41.46,99.77-97.96-6.49,1-13.91.44-18.5-1.08ZM189.43,100.67c-1.14,14.41-8.88,21.7-18.84,19.73,1.22-1.86,1.91-4.2,1.81-6.73-.2-5.76-4.38-10.28-9.31-10.11-1.19.05-2.31.35-3.34.9-.18-12.44,7.46-25.47,17.83-25.05,9.79.4,12.61,11.61,11.84,21.25ZM184.98,74.57c-10.83-6.57-24.46-2.94-28.57,9.7-3.04-21.11,25.78-25.59,28.57-9.7ZM105.35,113.13c-4.16.16-7.53,3.61-8.35,8.16-3.04-4.1-4.5-9.51-4.48-15.36.02-5.63,4.03-12.71,11.74-14.07,14.38-2.54,26.34,9.88,26.83,22.85.29,7.89-5.63,13.79-16.37,14.18-.43.01-.86.02-1.26.02.82-1.65,1.28-3.61,1.2-5.67-.22-5.77-4.39-10.28-9.32-10.11ZM127.87,90.75c-13.02-12.08-35.45-15.58-47.29-.32,2.39-22.61,39.41-25.04,47.29.32ZM209.44,127.52c-1.9,15.39-9.91,33.27-33.73,43.91-15.49,6.92-19.77,22.41-42.14,23.77-19.1,1.16-23.25-13.38-39.93-16.05-22.76-3.64-34.94-13.67-33.05-28.94,2.05-16.56,25.94-28.23,65.19-10.94,11.42-12.86,39.86-27.12,53.99-6.4,5.24-10.96,14.39-21.19,21.2-21.6,6.14-.36,9.91,4.54,8.46,16.24Z"/>
+            <path d="M152.61,151.17c-22.44,17.79-27.48-6.58-47.53-5.36-4.65.28-8.7,2.05-10.68,5.4,11.87.42,19.64,35.65,40.76,34.86,7.68-.29,13.28-5.13,16.41-12.51,3.73-8.78,17.93-9.53,18.78-19.67-5.35,2.43-14.79,1.5-17.74-2.72ZM120.57,166.32c9.81-1.88,19.95,2.85,20.27,11.29-7.41,6.75-19.71.53-20.27-11.29Z"/>
+            <path d="M155.95,128.78c-6.39.39-12.95,3.35-12.99,8.72,9.34-.57,8.74,8.02,16.78,7.53,5.71-.35,9.75-5.17,9.44-10.18-.23-3.77-5.07-6.57-13.23-6.07Z"/>
+          </g>
+        </svg>
+        <span class="tag">Growth Plan, US + Japan</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#heard">Brief</a>
+        <a href="#read">Diagnosis</a>
+        <a href="#machine">The Build</a>
+        <a href="#market">Market</a>
+        <a href="#japan">Japan</a>
+        <a href="#plan">Plan</a>
+        <a href="#investment">Investment</a>
+        <a href="#next">Next</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <!-- ================= COVER ================= -->
+  <section id="window" class="sec">
+    <div class="hero-bg" aria-hidden="true"><span class="hero-veil"></span><span class="hero-grid"></span></div>
+    <div class="wrap cover">
+      <div class="doc-tag eyebrow reveal">Confidential &nbsp;&middot;&nbsp; Prepared for Namit Luther, Moda Sutra</div>
+      <h1 class="h-xl reveal d1">You built a product that sells itself.<br class="db" /> <span class="accent">Now let us build the machine that sells it every day.</span></h1>
+      <p class="lead reveal d2">One serum already does most of your revenue with almost no marketing behind it. That is rare. It means the hard part is done and the growth part has never been switched on. <b>This plan finishes the store, turns on the channels you are already approved for, and only then takes the proof to Japan.</b> Your accounts, flat pricing, and nothing spent abroad until the numbers at home say go.</p>
+      <div class="cover-cta reveal d3">
+        <a href="#heard" class="btn btn-ghost">Read the plan</a>
+      </div>
+      <div class="doc-meta reveal d3">
+        <div class="cell"><div class="k">Prepared for</div><div class="v">Namit Luther<br />Moda Sutra</div></div>
+        <div class="cell"><div class="k">Scope</div><div class="v">US D2C Growth, then Japan<br />Paid, CRO, Retention, Creative</div></div>
+        <div class="cell"><div class="k">Prepared by</div><div class="v">CyberForge Media</div></div>
+      </div>
+      <div class="stat-strip cols-3 reveal d4">
+        <div class="stat"><div class="n">$18K</div><div class="l">Monthly revenue from one serum, most of total sales, before a single growth channel is switched on</div></div>
+        <div class="stat"><div class="n">$36B</div><div class="l">US prestige beauty in 2025, with prestige skincare its single fastest-growing category (Circana)</div></div>
+        <div class="stat"><div class="n">$8.8B</div><div class="l">Japan skincare market in 2025, where gold on skin has read as premium for four centuries (IMARC)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 01 BRIEF ================= -->
+  <section id="heard" class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">The brief</div>
+        <h2 class="h-lg">The four facts<br class="db" /> <span class="accent">this plan is built on.</span></h2>
+        <p class="lead">Everything below hangs off these four. If one of them is wrong, tell us, and the plan moves with it.</p>
+      </div>
+      <div class="cardgrid two reveal d1">
+        <div class="gcard">
+          <div class="gnum">1</div>
+          <h3>The Product Pulls On Its Own</h3>
+          <p>One hero serum does around $18K a month, most of your sales, with repeat buyers coming back and no subscription button to press. A boutique partner in Dubai took a small sample run and reordered thousands of units within a month. <b>Product-market fit is not the question here.</b></p>
+        </div>
+        <div class="gcard">
+          <div class="gnum">2</div>
+          <h3>The Brand Is Built Premium</h3>
+          <p>Chemist-formulated, certification-backed, four genuinely different oil blends under one 24K line, finished with real gold. Your own customer videos say it before the box even opens: this looks expensive. At $88 you sit in the reachable-luxury gap, above the mass gold serums and below the Miami luxury names. <b>The positioning is right; it is just not being pushed.</b></p>
+        </div>
+        <div class="gcard">
+          <div class="gnum">3</div>
+          <h3>Every Growth Channel Is Still Off</h3>
+          <p>No subscription live. TikTok Shop and Instagram Shop approved and unused. Ninety Instagram followers behind an $18K month. No email engine, no marketplaces, no paid media running properly. <b>This is the rare case where the product works and nothing has been turned on yet.</b></p>
+        </div>
+        <div class="gcard">
+          <div class="gnum">4</div>
+          <h3>Trust Has To Be Earned, Not Assumed</h3>
+          <p>You have been burned by agencies before: spend that ran in someone else's account, a lock-in you were right to walk away from. So this plan is built so you never have to take our word for it. <b>Your accounts, flat pricing, milestone-gated setup, and a report you can read in five minutes every week.</b></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 DIAGNOSIS ================= -->
+  <section id="read" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="pchip">Phase 1, US</span></div>
+        <h2 class="h-lg">The product is premium.<br class="db" /> <span class="accent">The store sells it in spite of itself.</span></h2>
+        <p class="lead">We shopped modasutra.com like a first-time visitor before writing any of this. Here is the same shopper, on the store today and on the store we would build.</p>
+      </div>
+      <div class="tbl-wrap reveal d1">
+        <table class="ct">
+          <thead><tr><th style="width:26%">The moment</th><th style="width:37%">Today</th><th>With the system</th></tr></thead>
+          <tbody>
+            <tr>
+              <td class="brand-c">They land on the 24K serum page</td>
+              <td>$88, once. The page says there are no reviews yet, next to a product with five-star reviews living on another channel.<span class="pill no pill-below">One-time sale</span></td>
+              <td>Subscribe and save beside the price, real reviews ported in, one price everywhere.<span class="pill ok pill-below">Subscriber path</span></td>
+            </tr>
+            <tr>
+              <td class="brand-c">They wonder who made it</td>
+              <td>A lovely story that never says a chemist formulated it.<span class="pill no pill-below">Undersold</span></td>
+              <td>The chemist-founder story up front, the one claim competitors cannot copy.<span class="pill ok pill-below">Founder-led</span></td>
+            </tr>
+            <tr>
+              <td class="brand-c">They see an unboxing video and tap</td>
+              <td>The shop is dark. The tap dies at a link in a bio.<span class="pill no pill-below">Dead end</span></td>
+              <td>A shoppable post, checkout without leaving the app.<span class="pill ok pill-below">Shoppable</span></td>
+            </tr>
+            <tr>
+              <td class="brand-c">They buy, love it, finish the bottle</td>
+              <td>Nothing brings them back. Every customer is a one-time sale by default.<span class="pill no pill-below">No retention</span></td>
+              <td>A refill reminder timed to the bottle, an email flow that earns the second order.<span class="pill ok pill-below">Repeat buyer</span></td>
+            </tr>
+            <tr>
+              <td class="brand-c">They check out from Dubai or Bogota</td>
+              <td>A generic international line for the markets that actually drive your orders.<span class="pill warn pill-below">Generic</span></td>
+              <td>Named shipping promises for the countries already buying.<span class="pill ok pill-below">Localized</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="dg-caption reveal d2" style="margin-top:18px">None of this is fatal, and all of it is cheap to fix relative to what it costs you. Your custom rebuild is already coming. These fixes ride that launch, and they are the difference between a prettier store and a selling one. Paid traffic waits until they are in.</p>
+    </div>
+  </section>
+  <!-- ================= 03 THE BUILD ================= -->
+  <section id="machine" class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="pchip">Phase 1, US</span></div>
+        <h2 class="h-lg">Six builds, in order.<br class="db" /> <span class="accent">Infrastructure first, then traffic.</span></h2>
+        <p class="lead">Every item below is a concrete build in your own accounts, sequenced so nothing pays for traffic into a store that leaks. The order is the whole point.</p>
+      </div>
+
+      <div class="dg reveal d1">
+        <div class="dg-head">
+          <div class="dg-title">The first 90 days</div>
+        </div>
+        <div class="chart-scroll">
+          <svg class="chart g860" viewBox="0 0 860 372" role="img" aria-label="Ninety day plan. Store hardening and tracking run weeks zero to four. Subscription and email flows run weeks one to five. UGC and creator seeding run weeks three to seven. Meta ads launch around week six in the client's own account. TikTok Shop and Instagram Shop go live around week eight. Scaling runs from week eight onward." style="min-width:720px">
+            <g stroke="rgba(255,255,255,.05)">
+              <line x1="200" y1="44" x2="200" y2="344"/>
+              <line x1="304" y1="44" x2="304" y2="344"/>
+              <line x1="408" y1="44" x2="408" y2="344"/>
+              <line x1="512" y1="44" x2="512" y2="344"/>
+              <line x1="616" y1="44" x2="616" y2="344"/>
+              <line x1="720" y1="44" x2="720" y2="344"/>
+              <line x1="824" y1="44" x2="824" y2="344"/>
+            </g>
+            <text x="200" y="30" text-anchor="middle">Day 0</text>
+            <text x="304" y="30" text-anchor="middle">Wk 2</text>
+            <text x="408" y="30" text-anchor="middle">Wk 4</text>
+            <text x="512" y="30" text-anchor="middle">Wk 6</text>
+            <text x="616" y="30" text-anchor="middle">Wk 8</text>
+            <text x="720" y="30" text-anchor="middle">Wk 10</text>
+            <text x="824" y="30" text-anchor="middle">Wk 12</text>
+
+            <text x="188" y="80" text-anchor="end" class="lab-hi">Store + tracking</text>
+            <rect x="200" y="64" width="208" height="22" rx="4" fill="rgba(255,0,255,.4)"/>
+            <text x="418" y="80" text-anchor="start" class="lab-note">reviews ported, one price, server-side pixels</text>
+
+            <text x="188" y="128" text-anchor="end" class="lab-hi">Subscription + email</text>
+            <rect x="252" y="112" width="208" height="22" rx="4" fill="rgba(255,0,255,.3)"/>
+            <text x="470" y="128" text-anchor="start" class="lab-note">subscribe and save, welcome and refill flows</text>
+
+            <text x="188" y="176" text-anchor="end" class="lab-hi">UGC + creator</text>
+            <rect x="356" y="160" width="208" height="22" rx="4" fill="rgba(255,0,255,.3)"/>
+            <text x="574" y="176" text-anchor="start" class="lab-note">seeding, rights, first cut-downs</text>
+
+            <text x="188" y="224" text-anchor="end" class="lab-hi">Meta live, your account</text>
+            <rect x="512" y="208" width="312" height="22" rx="4" fill="#ff00ff" opacity=".9"/>
+            <text x="668" y="224" text-anchor="middle" class="lab-hi" opacity=".95">paid onto a fixed store</text>
+
+            <text x="188" y="272" text-anchor="end" class="lab-hi">TikTok + IG Shops</text>
+            <rect x="616" y="256" width="208" height="22" rx="4" fill="rgba(94,200,122,.5)"/>
+            <text x="616" y="272" text-anchor="start" class="lab-note" dx="-208" dy="0"></text>
+
+            <text x="188" y="320" text-anchor="end" class="lab-hi">Scale what wins</text>
+            <rect x="616" y="304" width="208" height="22" rx="4" fill="rgba(255,204,68,.34)"/>
+            <text x="720" y="320" text-anchor="middle" class="lab-hi" opacity=".9">fuel the winners</text>
+          </svg>
+        </div>
+        <p class="dg-caption"><b>The clock starts at account access, not at signature.</b> Paid stays off until tracking is clean and the store converts, so the first scaled dollar lands on something we already know works.</p>
+      </div>
+
+      <div class="cardgrid two reveal d2" style="margin-top:16px">
+        <div class="gcard">
+          <div class="gnum small">1</div>
+          <h3>Store Hardening And CRO</h3>
+          <p>We ride your rebuild: reviews ported in, price made consistent, the chemist story on every product page, the parfum finally purchasable, Dubai and Latin America named at checkout.</p>
+        </div>
+        <div class="gcard">
+          <div class="gnum small">2</div>
+          <h3>Subscription Architecture</h3>
+          <p>Subscribe and save on every serum. A serum with a fast, visible result is a replenishment product, and replenishment subscriptions retain far better than discovery boxes. Your repeat buyers are already asking for this.</p>
+        </div>
+        <div class="gcard">
+          <div class="gnum small">3</div>
+          <h3>Tracking And The Truth Layer</h3>
+          <p>Server-side conversion tracking and analytics installed in your accounts, wired to one dashboard. The reason a past spend vanished with nothing to show cannot happen here.</p>
+        </div>
+        <div class="gcard">
+          <div class="gnum small">4</div>
+          <h3>UGC And Creator Engine</h3>
+          <p>The this-looks-expensive reaction, systematized: seeding, usage rights, and a steady run of cut-downs a month. Shoppers trust a real person on camera far more than a brand ad, and gold flakes were made to be filmed.</p>
+        </div>
+        <div class="gcard">
+          <div class="gnum small">5</div>
+          <h3>TikTok Shop And IG Shop, Live</h3>
+          <p>The approvals you already hold, switched on: shoppable posts, product cards on every video, checkout in the app. Beauty is the top category on TikTok Shop for a reason.</p>
+        </div>
+        <div class="gcard">
+          <div class="gnum small">6</div>
+          <h3>Email And SMS Flows</h3>
+          <p>Welcome, abandoned cart, post-purchase, refill reminders. For an established store this layer commonly drives a quarter to a third of revenue. Today it does not exist at all.</p>
+        </div>
+      </div>
+
+      <div class="callout reveal d3" style="margin-top:16px">
+        <p><b>Paid media, with the honest number first.</b> Beauty runs a lower return on ad spend than most categories because cold prospecting feeds retargeting, email and repeat purchase. We target a realistic blended number and say so out loud, in your ad account, spend paid straight to the platforms. The pitch that promises the moon is the pitch you already walked away from.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 THE MARKET ================= -->
+  <section id="market" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">The market</div>
+        <h2 class="h-lg">Your category moved to video.<br class="db" /> <span class="accent">That is where you are strongest.</span></h2>
+      </div>
+
+      <div class="explain reveal d1">
+        <div class="k">What this section is getting at</div>
+        <p>One simple argument: <b>gold skincare barely gets searched on Google, but it is made for short-form video, and video shopping is exploding.</b> So the growth engine here is not SEO, it is TikTok Shop, Instagram, and creator content, which is exactly the channel you are already approved for and not using. The comparison cards below show brands that scaled the same way, and where your $88 price sits among them.</p>
+      </div>
+
+      <div class="dg reveal d1">
+        <div class="dg-head">
+          <div class="dg-title">TikTok Shop US sales, the channel you are approved for</div>
+        </div>
+        <div class="chart-scroll">
+          <svg class="chart g860" viewBox="0 0 760 300" role="img" aria-label="TikTok Shop US gross merchandise value: about 7.6 billion dollars in 2024, 15.8 billion in 2025, and a 23.4 billion forecast for 2026. Beauty is the top category." style="min-width:620px">
+            <text x="60" y="26" class="lab-note">$7.6B (2024), $15.8B (2025), $23.4B forecast (2026). eMarketer</text>
+            <g stroke="rgba(255,255,255,.05)">
+              <line x1="60" y1="70" x2="730" y2="70"/>
+              <line x1="60" y1="130" x2="730" y2="130"/>
+              <line x1="60" y1="190" x2="730" y2="190"/>
+            </g>
+            <line x1="60" y1="250" x2="730" y2="250" stroke="rgba(255,255,255,.14)"/>
+            <text x="52" y="254" text-anchor="end">$0</text>
+            <text x="52" y="194" text-anchor="end">$8B</text>
+            <text x="52" y="134" text-anchor="end">$16B</text>
+            <text x="52" y="74" text-anchor="end">$24B</text>
+            <rect x="130"  y="193" width="120" height="57" rx="4" fill="rgba(255,0,255,.35)"/>
+            <rect x="330" y="131" width="120" height="119" rx="4" fill="rgba(255,0,255,.6)"/>
+            <rect x="530" y="75"  width="120" height="175" rx="4" fill="#FF00FF"/>
+            <text x="190" y="181" text-anchor="middle" class="lab-hi">7.6</text>
+            <text x="390" y="119" text-anchor="middle" class="lab-hi">15.8</text>
+            <text x="590" y="63"  text-anchor="middle" class="lab-mag">23.4</text>
+            <text x="190" y="272" text-anchor="middle">2024</text>
+            <text x="390" y="272" text-anchor="middle">2025</text>
+            <text x="590" y="272" text-anchor="middle">2026 forecast</text>
+          </svg>
+        </div>
+        <p class="dg-caption">Beauty is the single biggest category on TikTok Shop, and a serum with visible gold flakes is one of the most watchable products in it. Your shop is approved and has never posted.</p>
+      </div>
+
+      <div class="cardgrid two reveal d2" style="margin-top:16px">
+        <div class="gcard">
+          <div class="gn gnrow"><span class="gnbadge">1</span> Comparison</div>
+          <h3>The Gold Oil Crossover</h3>
+          <p>Farsali sells a 24K-gold-infused face oil at $54 and grew from indie to global on social video, not search. That is the closest format comparison to your hero product, and the exact playbook it was built for.</p>
+        </div>
+        <div class="gcard">
+          <div class="gn gnrow"><span class="gnbadge">2</span> Comparison</div>
+          <h3>Clean Serums Exit At $845M</h3>
+          <p>Drunk Elephant, a US clean-skincare brand, was acquired by Shiseido for $845M and grew many times over afterward. Proof that chemist-credible clean skincare scales, and that it travels to Japan.</p>
+        </div>
+        <div class="gcard">
+          <div class="gn gnrow"><span class="gnbadge">3</span> Comparison</div>
+          <h3>The Clean Luxury Shelf</h3>
+          <p>True Botanicals sells hero serums from $90 to $188. Your $88 sits right at the entry of the clean-luxury band, with a differentiator none of them hold: visible 24K gold and a chemist founder.</p>
+        </div>
+        <div class="gcard">
+          <div class="gn gnrow"><span class="gnbadge">4</span> Comparison</div>
+          <h3>Your Miami Ceiling</h3>
+          <p>LILFOX, a Miami botanical skincare house, sells a 30ml face oil at $209. Same city, same craft story, more than double your price. The headroom above you is real and local.</p>
+        </div>
+      </div>
+
+      <div class="callout reveal d3" style="margin-top:16px">
+        <p><b>The lane you hold is reachable luxury.</b> $88 sits well above the mass gold serums and well below the luxury names, premium enough to protect margin and reachable enough to scale on video. And the same instinct, clean and gold and crafted, has been a premium shelf in Japan for four hundred years.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ================= 05 THE GATE ================= -->
+  <section id="gate" class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">The gate</div>
+        <h2 class="h-lg">Japan does not start on a date.<br class="db" /> <span class="accent">It starts on proof.</span></h2>
+        <p class="lead">One rule sits between the two phases: Japan spends nothing until the US pays for it. You asked us to start with the US and earn the rest. That is exactly how this is built.</p>
+      </div>
+      <div class="dg reveal d1">
+        <div class="dg-head">
+          <div class="dg-title">How The Phases Hand Off</div>
+        </div>
+        <ol class="flow left">
+          <li class="fnode">
+            <div class="fn">1</div>
+            <h4>The US Engine Holds Its Numbers</h4>
+            <p class="fd">Subscription live and converting, paid holding its target in your own account, the store clean and tracked. All of it visible in the weekly report.</p>
+          </li>
+          <li class="fnode">
+            <div class="fn">2</div>
+            <h4>Proof, Not A Date</h4>
+            <p class="fd">When the numbers hold, the gate opens. No fixed calendar and no pressure to jump early. The dashboard decides, and you watch it decide.</p>
+          </li>
+          <li class="fnode">
+            <div class="fn">3</div>
+            <h4>Japan Opens At Speed</h4>
+            <p class="fd">The compliance folder and trademark are already handled by then, so Japan starts fast with a small first shipment, the test-first play we described on the call.</p>
+          </li>
+        </ol>
+        <p class="dg-caption"><b>Why this order and not both at once:</b> the same dollars that would gamble on a cold Japan launch become a launch with a proven selling machine behind it and live economics to price from. The gate is where this stops being two plans and becomes one.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 06 JAPAN ================= -->
+  <section id="japan" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="pchip p2">Phase 2, Japan</span></div>
+        <h2 class="h-lg">Japan did not need convincing about gold on skin. <span class="gold">Japan invented the idea.</span></h2>
+        <p class="lead">Kanazawa has hammered gold leaf for four centuries, luxury spas sell gold facials today, and Japan's leading gold-leaf house already sells a gold serum. Your product is not a foreign gimmick there. It is an American chemist's take on a Japanese idea, arriving home.</p>
+      </div>
+
+      <div class="cardgrid two reveal d1">
+        <div class="gcard">
+          <div class="eyebrow" style="margin-bottom:14px">The heritage</div>
+          <h3>Gold Is Already Premium Coded Here</h3>
+          <p>Kanazawa produces almost all of Japan's gold leaf, a four-hundred-year craft on the UNESCO heritage list. Gold-leaf facials run in luxury spas, and the leading gold-leaf house sells a gold serum at prestige prices. <b>You do not have to teach this market. You have to show up in it correctly.</b></p>
+        </div>
+        <div class="gcard">
+          <div class="eyebrow" style="margin-bottom:14px">The demographics</div>
+          <h3>The Aging Care Capital Of The World</h3>
+          <p>Nearly thirty percent of Japan is aged sixty-five or older, a world record, with a median age approaching fifty. Growth in Japanese beauty comes from premium positioning, not population. <b>Aging care is not a trend there. It is the permanent center of the category.</b></p>
+        </div>
+      </div>
+
+      <div class="stat-strip cols-3 reveal d1" style="margin-top:16px">
+        <div class="stat"><div class="n">16.3%</div><div class="l">Yearly growth of Japan's clean-beauty segment, the fastest-growing slice of the market (Transpire estimate)</div></div>
+        <div class="stat"><div class="n">94%</div><div class="l">Of Japanese online shopping runs through Amazon and Rakuten, and beauty is the fastest-growing category on both</div></div>
+        <div class="stat"><div class="n">16.5M</div><div class="l">Monthly visitors on the review site most Japanese women check before buying beauty products</div></div>
+      </div>
+
+      <div class="reveal d2" style="margin-top:36px">
+        <div class="eyebrow" style="margin-bottom:18px">The precedent</div>
+        <div class="cardgrid two">
+          <div class="gcard">
+            <div class="gnum">1</div>
+            <h3>Drunk Elephant Sells Out In Tokyo</h3>
+            <p>The US clean-serum brand entered Japan through prestige channels and its Tokyo stores repeatedly sell out. Clean American skincare with a strong founder story is a proven import, not an experiment.</p>
+          </div>
+          <div class="gcard">
+            <div class="gnum">2</div>
+            <h3>The Digital First Sequence Works</h3>
+            <p>The Ordinary debuted in Japan and scaled through Amazon's Premium Beauty program, the exact curated lane we would target for you. Foreign indie brands succeed there without a Japanese entity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 07 THE RULEBOOK (FORK) ================= -->
+  <section id="rulebook" class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow"><span class="pchip p2">Phase 2, Japan</span></div>
+        <h2 class="h-lg">Two ways into Japan:<br class="db" /> <span class="accent">test first, or ship and pray.</span></h2>
+        <p class="lead">Cosmetics are a navigable import: a licensed local partner and a per-product filing, no pre-market approval. The rules are exact, though, and the only real decision is when you find out you are compliant, on a small test run or on a full shipment.</p>
+      </div>
+      <div class="dg reveal d1">
+        <div class="dg-head">
+          <div class="dg-title">The Fork</div>
+        </div>
+        <div class="fork">
+          <div class="lane pick">
+            <div class="lk"><span>The lane we run, test first</span></div>
+            <h3>A Small Run Flies, Then The Volume Follows</h3>
+            <p class="sub">Compliance done on purpose, before inventory is at stake. The sequence we described on the call.</p>
+            <div class="row"><span class="rk">Partner</span><span class="rv"><b>None to build.</b> A licensed local partner takes legal responsibility, and you keep your brand and your margin.</span></div>
+            <div class="row"><span class="rk">Filing</span><span class="rv"><b>Notification, not approval.</b> A per-product filing, the fast lane cosmetics get when the claims stay compliant.</span></div>
+            <div class="row"><span class="rk">Claims</span><span class="rv"><b>Rewritten before the border.</b> Anti-aging is not a permitted claim in Japan, so the copy is adapted to the aging-care wording that is allowed.</span></div>
+            <div class="row"><span class="rk">Gold</span><span class="rv">Established there as a cosmetic ingredient, with deep local precedent. Not a blocker.</span></div>
+            <p class="verdict"><b>The full shipment lands pre-cleared.</b> That is the whole point.</p>
+          </div>
+          <div class="lane">
+            <div class="lk"><span>The lane we do not run, ship and pray</span></div>
+            <h3>Send The Full Order, Find Out At The Border</h3>
+            <p class="sub">The same law applies either way. This lane just meets it with your whole inventory on the line.</p>
+            <div class="row"><span class="rk">Partner</span><span class="rv">Still required, discovered late, engaged in a hurry at rush pricing.</span></div>
+            <div class="row"><span class="rk">Filing</span><span class="rv">Same filing, but a wrong label now means relabeling or re-exporting a full shipment at your cost.</span></div>
+            <div class="row"><span class="rk">Claims</span><span class="rv">Anti-aging printed on the box is a pulled listing and a reprint, not a translation fix.</span></div>
+            <div class="row"><span class="rk">Timeline</span><span class="rv">Unknowable. Held goods bill storage daily and answer to nobody's launch calendar.</span></div>
+            <p class="verdict"><b>The cost of failure is the whole load,</b> and the brand's first impression in the market.</p>
+          </div>
+        </div>
+        <div class="redline">
+          <span class="ri" aria-hidden="true">!</span>
+          <div>
+            <p style="margin:0 0 4px"><b>What the label may never say:</b></p>
+            <ul>
+              <li>Anti-aging is not a permitted cosmetic claim in Japan. The compliant frame is aging care.</li>
+              <li>Permitted phrases such as gives skin firmness and gives skin luster are fine to use.</li>
+              <li>The 24K gold story is fully allowed, since Japan restricts efficacy claims, not material or luxury claims.</li>
+              <li>The medical-sounding copy gets rewritten, in Japanese, before anything ships.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="dg-caption"><b>The fork is not much of a fork.</b> A small flown run and a claims rewrite buy certainty for everything behind them. You caught a two-millimeter packaging error from a supplier because details matter to you. Japan is that instinct, written into law.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 08 THE PLAN ================= -->
+  <section id="plan" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">The plan</div>
+        <h2 class="h-lg">One machine,<br class="db" /> <span class="accent">two phases.</span></h2>
+        <p class="lead">Phase 1 runs on calendar weeks and starts at account access. Phase 2 runs on the gate and starts on proof. Below, the shape of both.</p>
+      </div>
+      <div class="phases reveal d1">
+        <div class="phase core">
+          <div class="pk">Phase 1, US</div>
+          <h3>Fix And Feed</h3>
+          <div class="pw">Weeks 1 to 12</div>
+          <ul>
+            <li>Store hardening, subscription, email and tracking live in the first weeks</li>
+            <li>UGC and creator engine seeded and shipping</li>
+            <li>Meta in your own account at week six, TikTok and IG Shops at week eight</li>
+            <li>Trademark filed early, ramp tuned ahead of the gifting season</li>
+          </ul>
+        </div>
+        <div class="phase p2">
+          <div class="pk">The gate</div>
+          <h3>Prove It</h3>
+          <div class="pw">Proof, not a date</div>
+          <ul>
+            <li>Subscription converting, paid holding target, the store clean</li>
+            <li>Claims rewrite and Japanese label built quietly in the background</li>
+            <li>Landed-cost math finalizes the Japan price</li>
+            <li>When the numbers hold, the first shipment books</li>
+          </ul>
+        </div>
+        <div class="phase p3">
+          <div class="pk">Phase 2, Japan</div>
+          <h3>Land And Switch On</h3>
+          <div class="pw">Gate plus about four months</div>
+          <ul>
+            <li>Licensed partner engaged, a small test shipment flies first</li>
+            <li>Quiet launch on Amazon Japan, review seeding under it</li>
+            <li>Paid in Japanese and the local subscription turned on</li>
+            <li>Rakuten opens after clearance, retail follows the proof</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ================= 09 INVESTMENT ================= -->
+  <section id="investment" class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Investment</div>
+        <h2 class="h-lg">Phase 1, priced plainly.<br class="db" /> <span class="accent">Phase 2 pricing comes with the gate.</span></h2>
+        <p class="lead">Three tiers, every line itemized. Setup is milestone-gated, retainers are flat, and ad spend goes to the platforms through your own accounts, never through us. Minimum term is three months, then month to month.</p>
+      </div>
+      <div class="tiers reveal d1">
+
+        <div class="tier">
+          <div class="tag"><h3>Bronze</h3><span class="pill p4">Foundation</span></div>
+          <p class="sub">The store fixed and one paid channel run properly. For proving the model before pressing harder.</p>
+          <div class="money">
+            <div class="grp">One-time setup</div>
+            <div class="line"><span class="lbl">Ad ops, ecommerce setup</span><span class="amt">$7,500</span></div>
+            <div class="line"><span class="lbl">Landing pages, pack of 3</span><span class="amt">$3,600</span></div>
+            <div class="line"><span class="lbl">CRM and automation, basic</span><span class="amt">$2,400</span></div>
+            <div class="grp mo">Monthly retainer</div>
+            <div class="line"><span class="lbl">Media buying, starter</span><span class="amt">$4,500/mo</span></div>
+            <div class="line"><span class="lbl">SEO, starter</span><span class="amt">$1,500/mo</span></div>
+            <div class="total"><span class="lbl">Total</span><span class="amt">$13,500<small>setup, then $6,000/mo</small></span></div>
+          </div>
+        </div>
+
+        <div class="tier rec">
+          <div class="tag"><h3>Silver</h3><span class="pill core">Recommended</span></div>
+          <p class="sub">The full traffic system plus the automation your retention runs on. Sized to compound.</p>
+          <div class="money">
+            <div class="grp">One-time setup</div>
+            <div class="line"><span class="lbl">Ad ops, ecommerce setup</span><span class="amt">$7,500</span></div>
+            <div class="line"><span class="lbl">CRM and automation, pro</span><span class="amt">$5,400</span></div>
+            <div class="grp mo">Monthly retainer</div>
+            <div class="line"><span class="lbl">Media buying, growth</span><span class="amt">$7,500/mo</span></div>
+            <div class="line"><span class="lbl">SEO, growth</span><span class="amt">$2,700/mo</span></div>
+            <div class="line"><span class="lbl">Landing pages, monthly iteration</span><span class="amt">$1,200/mo</span></div>
+            <div class="total"><span class="lbl">Total</span><span class="amt">$12,900<small>setup, then $11,400/mo</small></span></div>
+          </div>
+        </div>
+
+        <div class="tier">
+          <div class="tag"><h3>Gold</h3><span class="pill p2">Everything, run for you</span></div>
+          <p class="sub">Silver, plus the content engine and full management at scale. The whole machine operated for you.</p>
+          <div class="money">
+            <div class="grp">One-time setup</div>
+            <div class="line"><span class="lbl">Ad ops, ecommerce setup</span><span class="amt">$7,500</span></div>
+            <div class="line"><span class="lbl">CRM and automation, pro</span><span class="amt">$5,400</span></div>
+            <div class="line"><span class="lbl">Landing pages, pack of 3</span><span class="amt">$3,600</span></div>
+            <div class="grp mo">Monthly retainer</div>
+            <div class="line"><span class="lbl">Media buying, scale</span><span class="amt">$13,500/mo</span></div>
+            <div class="line"><span class="lbl">SEO, scale</span><span class="amt">$4,800/mo</span></div>
+            <div class="line"><span class="lbl">CRM and automation, management</span><span class="amt">$1,050/mo</span></div>
+            <div class="total"><span class="lbl">Total</span><span class="amt">$16,500<small>setup, then $19,350/mo</small></span></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="reco reveal d1" style="margin-bottom:32px">
+        <p><b>Our recommendation is Silver.</b> It is the smallest package that runs the full traffic system plus the automation your retention needs. If the dashboard says the next tier pencils out, you upgrade then. The machine pays for its own upgrades.</p>
+      </div>
+      <div class="callout reveal d2">
+        <p><b>The fine print, plainly.</b> Ad spend is yours and goes to the platforms at cost, never marked up. Every account is yours from day one; if we disappeared tomorrow, the machine keeps running. Every ad, page and post is approved by you against your brand guide before a customer sees it. Phase 2 in Japan is priced as its own short proposal when the gate is in sight, in the same flat shape, with partner, filing and freight costs passed through at cost. The one Japan item worth starting early is the trademark, since Japan grants marks to whoever files first. All amounts USD.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10 WHY CFM ================= -->
+  <section id="why-cfm" class="sec alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Why CyberForge</div>
+        <h2 class="h-lg">Built so you never have to<br class="db" /> <span class="accent">take our word for it.</span></h2>
+      </div>
+      <div class="split" style="margin-top:0">
+        <div class="panel reveal d1">
+          <div class="k">The structure</div>
+          <p style="margin-bottom:14px"><b style="color:#fff">Setup is milestone-gated, retainers are flat, and every account is yours from day one.</b> If the machine does not demonstrably work, you stop paying for it. One dashboard, one weekly note, five minutes to read.</p>
+          <p>We heard the history: spend that ran in someone else's account, a lock-in you were right to refuse. So ads run in your account, never ours, and there is no long lock-in. The free media audit still stands, and because your account is clean, it starts honest.</p>
+        </div>
+        <div class="panel hi reveal d2">
+          <div class="k">The Japan side, proven</div>
+          <p style="margin-bottom:16px"><b style="color:#fff">Japan market entry is our core offer, not a side project.</b> Strategy, compliance, logistics and growth run as one relationship. A client in our spice vertical, ROMA Spices, walked this exact road and now sells on Amazon Japan. A walkthrough of a live listing comes with the proposal call.</p>
+          <ul class="checklist">
+            <li><b>Written for Japan, not translated into it.</b> Listings, labels and claims in native, compliant Japanese</li>
+            <li><b>Import and tax fluency.</b> Licensed partner coordination, per-product filings, customs</li>
+            <li><b>Shipping and warehousing knowhow.</b> Test-first sequencing and fulfillment set up correctly</li>
+            <li><b>One relationship.</b> Partner, lab and trademark firm, vetted and coordinated by us</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 11 NEXT ================= -->
+  <section id="next" class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Next steps</div>
+        <h2 class="h-lg">A few files from you<br class="db" /> <span class="accent">starts the clock.</span></h2>
+      </div>
+      <div class="reco reveal d1">
+        <p>The whole ask fits in one email: <b>account access, your assets, and the compliance folder.</b> Everything else on this page is our job.</p>
+      </div>
+      <div class="steps reveal d2">
+        <div class="step-row">
+          <div class="step-num">1</div>
+          <div class="sn">You, as soon as possible</div>
+          <h3>Send The Starting Kit</h3>
+          <p>Access to your store, ad accounts and analytics; your product and creator footage; and the certifications and safety documents you said are ready. <b>That is the whole list.</b></p>
+        </div>
+        <div class="step-row">
+          <div class="step-num">2</div>
+          <div class="sn">Us, within days</div>
+          <h3>The Audit And The Plan</h3>
+          <p>We audit the funnel, run the free media audit on your real account, spec the store fixes and first creative, and come back with committed setup timing and a first-month plan.</p>
+        </div>
+        <div class="step-row">
+          <div class="step-num">3</div>
+          <div class="sn">Together</div>
+          <h3>One Yes, And Week Zero Begins</h3>
+          <p>Tracking goes live, the store fixes ship, and the channels you are already approved for switch on. The trademark files quietly in the background, so Japan is ready the day the numbers say go.</p>
+        </div>
+      </div>
+      <div class="pill-strip reveal d2">
+        <span class="pill core">Foundation live within days</span>
+        <span class="pill p2">Channels on within weeks</span>
+        <span class="pill p3">Japan when the numbers say go</span>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ================= CTA + FOOTER ================= -->
+  <div class="cta-shell" id="ctashell">
+    <div class="cta-art" aria-hidden="true"></div>
+    <section id="cta-band">
+      <div class="wrap">
+        <div class="cta-inner reveal">
+          <h2 class="h-lg">A product that sells itself,<br class="db" /> <span class="accent">and no machine behind it. Yet.</span></h2>
+          <p>Send the access and the assets, and the audit, the plan and a first-month media plan come back within days.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <p class="foot-legal">Confidential, prepared specifically for Namit Luther and Moda Sutra. Strategy reflects the discovery call of July 17, 2026 and a research pass of modasutra.com and public market data on July 20, 2026. Market figures are cited to their sources; any claim we could not verify is marked as such. Pricing is confirmed against the final scope before signing. Ad spend is the client's and passes through at cost. All amounts USD.</p>
+        <div class="cfm-foot">
+          <a href="#window" class="flogo" aria-label="CyberForge Media"><svg viewBox="0 0 1150.11 218.1" fill="white" aria-hidden="true">
+          <g>
+            <path d="M328.86,74.84c-24.13,0-39.99,18.62-39.99,41.37s15.34,41.37,40.16,41.37c14.31,0,24.13-5.34,34.48-16.38l15,13.1c-11.03,14.48-28.62,23.96-49.47,23.96-37.23,0-63.44-26.2-63.44-62.06s26.72-62.06,63.09-62.06c19.31,0,35.34,8.79,46.37,20.69l-14.14,14.14c-8.45-8.1-18.44-14.14-32.06-14.14Z"/>
+            <path d="M410.4,168.96l-38.27-76.02h23.96l25.86,52.06,23.62-52.06h23.1l-56.71,122.39h-23.1l21.55-46.37Z"/>
+            <path d="M500.73,98.8c7.07-5,15-7.58,23.96-7.58,22.58,0,40.68,17.93,40.68,43.44s-18.27,43.61-41.03,43.61c-10.52,0-18.96-3.62-25.34-8.96v7.24h-20.69V54.16h22.41v44.65ZM521.24,111.56c-8.1,0-14.82,3.28-20.51,9.83v26.72c4.83,6.03,11.72,9.83,20.17,9.83,12.07,0,22.06-9.48,22.06-23.27s-9.83-23.1-21.72-23.1Z"/>
+            <path d="M618.12,178.27c-24.65,0-43.09-17.24-43.09-43.44,0-23.27,15.17-43.61,40.68-43.61,24.13,0,39.47,19.48,39.47,42.75,0,2.41-.17,4.48-.52,6.38h-58.09c1.38,11.72,10.69,18.96,22.75,18.96,9.65,0,17.07-5,21.38-9.14l12.41,13.1c-8.45,9.65-21.38,15-34.99,15ZM615.71,109.66c-10.34,0-17.24,7.07-18.44,15.17h35.51c-.69-8.1-6.9-15.17-17.07-15.17Z"/>
+            <path d="M715.18,112.08c-8.27,0-17.07,3.62-22.41,11.89v52.58h-22.41v-83.61h21.55v8.45c5-6.21,13.96-9.65,24.31-9.65,2.24,0,4.48.17,6.72.69v20.17c-2.24-.52-4.48-.52-7.76-.52Z"/>
+            <path d="M759.65,101.56h38.79v20.69h-38.79v54.3h-23.27V55.88h72.4v20.69h-49.13v25Z"/>
+            <path d="M852.57,91.22c25.17,0,43.96,19.48,43.96,43.61s-18.79,43.44-43.96,43.44-43.96-19.31-43.96-43.44,18.79-43.61,43.96-43.61ZM852.57,157.93c13.1,0,21.55-10.52,21.55-23.1s-8.45-23.27-21.55-23.27-21.55,10.86-21.55,23.27,8.45,23.1,21.55,23.1Z"/>
+            <path d="M956.52,112.08c-8.27,0-17.07,3.62-22.41,11.89v52.58h-22.41v-83.61h21.55v8.45c5-6.21,13.96-9.65,24.31-9.65,2.24,0,4.48.17,6.72.69v20.17c-2.24-.52-4.48-.52-7.76-.52Z"/>
+            <path d="M1055.64,169.31c0,15.17-2.59,23.96-7.58,31.03-7.58,10.52-21.03,16.72-37.06,16.72s-31.72-7.41-40.16-17.24l13.45-13.79c4.48,3.96,12.93,11.2,26.72,11.2,7.41,0,13.1-2.07,17.07-6.72,3.45-3.96,5.17-8.79,5.17-19.82-6.03,4.65-13.96,7.58-23.62,7.58-22.75,0-41.03-18.1-41.03-43.61s18.1-43.44,40.68-43.44c9.83,0,18.27,2.93,25.68,8.96v-7.24h20.69v76.37ZM1013.06,157.93c8.45,0,15.34-3.79,20.17-9.83v-26.72c-5.69-6.55-12.41-9.83-20.51-9.83-11.89,0-21.72,9.83-21.72,23.1s10,23.27,22.06,23.27Z"/>
+            <path d="M1113.05,178.27c-24.65,0-43.1-17.24-43.1-43.44,0-23.27,15.17-43.61,40.68-43.61,24.13,0,39.47,19.48,39.47,42.75,0,2.41-.17,4.48-.52,6.38h-58.09c1.38,11.72,10.69,18.96,22.75,18.96,9.65,0,17.07-5,21.38-9.14l12.41,13.1c-8.45,9.65-21.38,15-34.99,15ZM1110.63,109.66c-10.34,0-17.24,7.07-18.44,15.17h35.51c-.69-8.1-6.9-15.17-17.07-15.17Z"/>
+          </g>
+          <path fill="#FF00FF" d="M244.26,97.01c0,70.84-50.99,119.37-110.64,121.01C57.54,220.1,19.76,181.68,0,127.12c17.75-1.85,32.99-6.94,39.67-22.19-24.25-25.34-3.95-43.84-32.41-82.36,27.04,4.93,58.56,4.86,78.5,16.34,3.03-1.21,6.12-2.29,9.23-3.23-1.18-8.53-1.17-19.45.23-24.81,1.98,2.62,4.53,4.72,6.29,5.88.99-4.98,2.95-12.1,4.69-16.75,7.72,21.36,22.96,30.71,42.27,31.99,21.02-18.8,47.27-25.86,74.47-24.14-4.74,6.35-9.94,16.48-8.37,31.01,2.09,19.42-5.47,31.55-7.68,35.44,2.43,17.38,10.52,19.02,24.56,17.84,0,2.08-.89,5.17-1.61,7.05,4.47-.31,11.52-1.51,14.42-2.18Z"/>
+          <g fill="black">
+            <path d="M200.1,65.68c9.89-18.96-.13-31.14,7.2-47.44-15.98.4-36.32,7.93-47.91,17.86,19.71,3.04,36.73,15.16,40.71,29.57Z"/>
+            <path d="M214.28,107.81c1.81-1.16,4.17-3.7,4.74-6.19-12.78-.55-16.58-7.68-20.97-22.14-7.98-26.26-26.15-33.1-44.36-36.45-16.85-3.1-33.41-3.62-43.75-19.26-1.23,4.39-.59,10.34,1.88,14.77-2.52-1.28-4.76-2.93-6.88-4.91-.07,5.17,2.35,12.08,9.56,15.34-6.64.4-10.2-1.29-13.7-4.54-5.22,1.4-10.52,3.27-15.86,5.71-16.26-11.33-40.37-10.87-60.35-15.57,14.09,22.45,6.84,46.06,18.77,59.46,7.7-9.81,4.07-33.05-.37-40.81,9.56.76,17.86,5.79,21.25,12.22-8.23,6.56-11.28,15.45-13.5,35.75-1.97,18.05-19.29,30.04-33.49,32.77,7.74,10.45,17.31,16.09,28.92,20.62-4.66,1.56-11.81,1.38-17.88.33,18.07,35.8,65.08,54.35,104.73,51.94,48.82-2.97,93.12-41.46,99.77-97.96-6.49,1-13.91.44-18.5-1.08ZM189.43,100.67c-1.14,14.41-8.88,21.7-18.84,19.73,1.22-1.86,1.91-4.2,1.81-6.73-.2-5.76-4.38-10.28-9.31-10.11-1.19.05-2.31.35-3.34.9-.18-12.44,7.46-25.47,17.83-25.05,9.79.4,12.61,11.61,11.84,21.25ZM184.98,74.57c-10.83-6.57-24.46-2.94-28.57,9.7-3.04-21.11,25.78-25.59,28.57-9.7ZM105.35,113.13c-4.16.16-7.53,3.61-8.35,8.16-3.04-4.1-4.5-9.51-4.48-15.36.02-5.63,4.03-12.71,11.74-14.07,14.38-2.54,26.34,9.88,26.83,22.85.29,7.89-5.63,13.79-16.37,14.18-.43.01-.86.02-1.26.02.82-1.65,1.28-3.61,1.2-5.67-.22-5.77-4.39-10.28-9.32-10.11ZM127.87,90.75c-13.02-12.08-35.45-15.58-47.29-.32,2.39-22.61,39.41-25.04,47.29.32ZM209.44,127.52c-1.9,15.39-9.91,33.27-33.73,43.91-15.49,6.92-19.77,22.41-42.14,23.77-19.1,1.16-23.25-13.38-39.93-16.05-22.76-3.64-34.94-13.67-33.05-28.94,2.05-16.56,25.94-28.23,65.19-10.94,11.42-12.86,39.86-27.12,53.99-6.4,5.24-10.96,14.39-21.19,21.2-21.6,6.14-.36,9.91,4.54,8.46,16.24Z"/>
+            <path d="M152.61,151.17c-22.44,17.79-27.48-6.58-47.53-5.36-4.65.28-8.7,2.05-10.68,5.4,11.87.42,19.64,35.65,40.76,34.86,7.68-.29,13.28-5.13,16.41-12.51,3.73-8.78,17.93-9.53,18.78-19.67-5.35,2.43-14.79,1.5-17.74-2.72ZM120.57,166.32c9.81-1.88,19.95,2.85,20.27,11.29-7.41,6.75-19.71.53-20.27-11.29Z"/>
+            <path d="M155.95,128.78c-6.39.39-12.95,3.35-12.99,8.72,9.34-.57,8.74,8.02,16.78,7.53,5.71-.35,9.75-5.17,9.44-10.18-.23-3.77-5.07-6.57-13.23-6.07Z"/>
+          </g>
+        </svg></a>
+          <p class="fcopy">&copy; 2026 CyberForge. All rights reserved.</p>
+          <ul class="flinks">
+            <li><a href="#why-cfm">About</a></li>
+            <li><a href="#machine">Services</a></li>
+            <li><a href="#market">Results</a></li>
+            <li><a href="#next">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    var topbar = document.getElementById('topbar');
+    function syncTopbar(){ topbar.classList.toggle('scrolled', scrollY > 24); }
+    addEventListener('scroll', syncTopbar, {passive:true}); syncTopbar();
+
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+    (function(){
+      var shell = document.getElementById('ctashell'); if(!shell) return;
+      shell.classList.add('bg-ready');
+    })();
+
+    (function(){
+      if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var n = innerWidth < 720 ? 4 : 7;
+      for(var i=0;i<n;i++){
+        var p = document.createElement('div'); p.className = 'petal'; p.setAttribute('aria-hidden','true');
+        var scale = 0.6 + Math.random()*0.45, drift = -8 + Math.random()*22;
+        var baseRot = Math.random()*360, spin = (110 + Math.random()*200) * (Math.random() > .5 ? 1 : -1), op = 0.08 + Math.random()*0.1;
+        p.style.left = (-8 + Math.random()*108) + 'vw';
+        p.style.setProperty('--dur', (16 + Math.random()*11).toFixed(1) + 's');
+        p.style.setProperty('--delay', (-Math.random()*24).toFixed(1) + 's');
+        p.style.setProperty('--drift', drift.toFixed(1) + 'vw');
+        p.style.setProperty('--r0', baseRot.toFixed(0) + 'deg'); p.style.setProperty('--spin', spin.toFixed(0) + 'deg');
+        p.style.setProperty('--scale', scale.toFixed(2)); p.style.setProperty('--op', op.toFixed(2));
+        p.style.setProperty('--blur', Math.random() < .5 ? '.6px' : '.3px');
+        document.body.appendChild(p);
+      }
+    })();
+  </script>
+</body>
+</html>
